@@ -41,7 +41,7 @@
             text-align: center;
             margin-bottom: 40px;
             padding: 30px;
-            background: linear-gradient(135deg, #A81E26, #D22730);
+            background: linear-gradient(135deg, #B01F27, #D22730);
             color: white;
             border-radius: 16px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.1);
@@ -91,7 +91,7 @@
         .card-icon {
             width: 30px;
             height: 30px;
-            background: linear-gradient(135deg, #A81E26, #D22730);
+            background: linear-gradient(135deg, #B01F27, #D22730);
             border-radius: 8px;
             display: flex;
             align-items: center;
@@ -208,7 +208,7 @@
         }
 
         .btn-primary {
-            background: linear-gradient(135deg, #A81E26, #D22730);
+            background: linear-gradient(135deg, #B01F27, #D22730);
             color: white;
         }
 
@@ -309,6 +309,14 @@
             }
         }
     </style>
+<link rel="stylesheet" href="https://citywidelv.github.io/cw-base.css">
+<script src="https://citywidelv.github.io/cw-ops-desk/cw-auth.js"></script>
+<script>/* Internal tool. One team unlock per device (cw-auth.js). No passcode box here: without a
+   saved passcode this page sends the browser to the hub gate and comes straight back. */
+(function(){ if(!window.CWAuth) return; var hub = /sales-hub/.test(document.referrer||"") ? "sales" : "ops";
+  var p = CWAuth.require({hub:hub}); if(!p){ document.documentElement.style.visibility="hidden"; return; }
+  window.addEventListener("load", function(){ CWAuth.validate(p,"auth").then(function(r){ if(r.ok===false) CWAuth.locked(hub,"Wrong passcode."); }); }); })();
+</script>
 </head>
 <body>
 <div style="background:#FFFFFF;border-bottom:3px solid #D22730;padding:10px 20px;"><img src="https://emailer.emfluence.com/clients/citywide/uploadedfiles/signature_logo.png" alt="City Wide Facility Solutions" style="height:42px;display:block;max-width:90%;object-fit:contain;object-position:left;"></div>
